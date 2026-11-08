@@ -268,7 +268,15 @@ https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Character_Stud
 
 ## EARTH
 
+[CATopalian_JS_Earthquake_Map](https://christopherandrewtopalian.github.io/CATopalian_JS_Earthquake_Map/CATopalian_JS_Earthquake_Map.html)
+
 [CATopalian JavaScript Earthquake Data Center](https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Earthquake_Data_Center/CATopalian_JavaScript_Earthquake_Data_Center.html) 
+
+[CATopalian JS Volcano Map](https://christopherandrewtopalian.github.io/CATopalian_JS_Volcano_Map/CATopalian_JS_Volcano_Map.html)
+
+## SKY
+
+[CATopalian_JS_Hurricane_Map.html](https://christopherandrewtopalian.github.io/CATopalian_JS_Hurricane_Map/CATopalian_JS_Hurricane_Map.html)
 
 ## GENETICS
 
