@@ -11,7 +11,7 @@ Christopher Andrew Topalian
 [LATEST REPOSITORIES](https://github.com/ChristopherAndrewTopalian?tab=repositories)  
 
 <details>
-## <summary> PYTHON</summary>
+<summary> PYTHON </summary>
 [pyside6dom](https://github.com/ChristopherAndrewTopalian/pyside6dom)  
 
 [https://pypi.org/project/pyside6dom/](https://pypi.org/project/pyside6dom/) pip install pyside6dom  
