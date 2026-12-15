@@ -52,7 +52,8 @@ pip install --upgrade pyside6dom
 https://github.com/ChristopherAndrewTopalian/CATopalian_CPP_Revolution
 </details>
 
-## JAVASCRIPT
+<details>
+  <summary> JAVASCRIPT</summary>
 
 [CATopalian JavaScript](https://christopherandrewtopalian.github.io/CATopalian_JavaScript/CATopalian_JavaScript.html)  
 
@@ -361,6 +362,7 @@ https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Character_Stud
 [CATopalian_Node.js_Computer_Science](https://github.com/ChristopherAndrewTopalian/CATopalian_Node.js_Computer_Science)
 
 [CATopalian_Node.js_Library](https://github.com/ChristopherAndrewTopalian/CATopalian_Node.js_Library)
+</details>
 
 ---
 
