@@ -49,7 +49,9 @@ pip install --upgrade pyside6dom
 
 <details>
   <summary> C++ </summary>
-https://github.com/ChristopherAndrewTopalian/CATopalian_CPP_Revolution
+[CATopalian_CPP_Revolution](https://github.com/ChristopherAndrewTopalian/CATopalian_CPP_Revolution)
+
+[cppjs](https://github.com/ChristopherAndrewTopalian/cppjs)  
 </details>
 
 <details>
@@ -72,6 +74,8 @@ https://github.com/ChristopherAndrewTopalian/CATopalian_CPP_Revolution
 ---
 
 # 2D GAME DESIGN
+
+[CATopalian JS DOD 2D Top Down Game World](https://christopherandrewtopalian.github.io/CATopalian_JS_DOD_2D_Top_Down_Game_World/CATopalian_JS_DOD_2D_Top_Down_Game_World.html)
 
 [CATopalian JS DOD Object Positions](https://christopherandrewtopalian.github.io/CATopalian_JS_DOD_Object_Positions/CATopalian_JS_DOD_Object_Positions.html)
 
