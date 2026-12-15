@@ -52,6 +52,8 @@ pip install --upgrade pyside6dom
 
 [CATopalian Python Blender Auburn MA 3D Simulator](https://github.com/ChristopherAndrewTopalian/CATopalian_Python_Blender_Auburn_MA_3D_Simulator)
 
+[CATopalian PY ESP32-S3 Tutorials](https://github.com/ChristopherAndrewTopalian/CATopalian_PY_ESP32-S3_Tutorials)
+
 ---
 </details>
 
@@ -372,6 +374,7 @@ https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Character_Stud
 ## NW.js
 
 [CATopalian NWJS Add to Array](https://github.com/ChristopherAndrewTopalian/CATopalian_NWJS_Add_to_Array)
+
 [CATopalian_JavaScript_NW.js
 ](https://github.com/ChristopherAndrewTopalian/CATopalian_JavaScript_NW.js)
 
@@ -421,6 +424,7 @@ https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Character_Stud
 [CATopalian Thin Wiretronics](https://github.com/ChristopherAndrewTopalian/CATopalian_Thin_Wiretronics)
 
 [CATopalian_Electronics](https://github.com/ChristopherAndrewTopalian/CATopalian_Electronics)
+
 </detail>
 
 ---
