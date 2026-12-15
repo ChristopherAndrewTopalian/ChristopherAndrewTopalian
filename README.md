@@ -408,6 +408,9 @@ https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Character_Stud
 [CATopalian Node.js Computer Science](https://github.com/ChristopherAndrewTopalian/CATopalian_Node.js_Computer_Science)
 
 [CATopalian Node.js Library](https://github.com/ChristopherAndrewTopalian/CATopalian_Node.js_Library)
+
+[CATopalian NodeJS SQLite Tutorials](https://github.com/ChristopherAndrewTopalian/CATopalian_NodeJS_SQLite_Tutorials)
+
 </details>
 
 ---
