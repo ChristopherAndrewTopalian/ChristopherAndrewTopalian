@@ -10,7 +10,8 @@ Christopher Andrew Topalian
 
 [LATEST REPOSITORIES](https://github.com/ChristopherAndrewTopalian?tab=repositories)  
 
-## PYTHON
+<details>
+<summary>## PYTHON</summary>
 [pyside6dom](https://github.com/ChristopherAndrewTopalian/pyside6dom)  
 
 [https://pypi.org/project/pyside6dom/](https://pypi.org/project/pyside6dom/) pip install pyside6dom  
@@ -44,6 +45,12 @@ pip install --upgrade pyside6dom
 [CATopalian Python Blender Auburn MA 3D Simulator](https://github.com/ChristopherAndrewTopalian/CATopalian_Python_Blender_Auburn_MA_3D_Simulator)
 
 ---
+</details>
+
+<details>
+  <summary> C++ </summary>
+https://github.com/ChristopherAndrewTopalian/CATopalian_CPP_Revolution
+</details>
 
 ## JAVASCRIPT
 
