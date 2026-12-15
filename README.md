@@ -22,6 +22,8 @@ pip install --upgrade pyside6dom
 
 [CATopalian_PY_PySide6DOM_Earthquake_Map](https://github.com/ChristopherAndrewTopalian/CATopalian_PY_PySide6DOM_Earthquake_Map)  
 
+[CATopalian PY PySide6DOM Earthquake Map with Zoom](https://github.com/ChristopherAndrewTopalian/CATopalian_PY_PySide6DOM_Earthquake_Map_with_Zoom)
+
 [CATopalian PY PySide6DOM Hurricane Map](https://github.com/ChristopherAndrewTopalian/CATopalian_PY_PySide6DOM_Hurricane_Map)
 
 [CATopalian_PY_PySide6DOM_PyTorch_Image_Classifier](https://github.com/ChristopherAndrewTopalian/CATopalian_PY_PySide6DOM_PyTorch_Image_Classifier)  
@@ -43,6 +45,8 @@ pip install --upgrade pyside6dom
 [CATopalian PY PySide6 PyTorch Image Classifier](https://github.com/ChristopherAndrewTopalian/CATopalian_PY_PySide6_PyTorch_Image_Classifier)
 
 [CATopalian PY PySide6 Weather Center](https://github.com/ChristopherAndrewTopalian/CATopalian_PY_PySide6_Weather_Center)
+
+[CATopalian PY HTML App Builder](https://github.com/ChristopherAndrewTopalian/CATopalian_PY_HTML_App_Builder)
 
 [CATopalian PY Blender Game Engine Tutorials](https://github.com/ChristopherAndrewTopalian/CATopalian_PY_Blender_Game_Engine_Tutorials)
 
@@ -331,6 +335,8 @@ https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Character_Stud
 
 [CATopalian JavaScript Math Generator](https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Math_Generator/CATopalian_JavaScript_Math_Generator.html)
 
+[CATopalian JS MathJS Template](https://github.com/ChristopherAndrewTopalian/CATopalian_JS_MathJS_Template)
+
 [CATopalian JavaScript Background Check Navigator
 ](https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Background_Check_Navigator/CATopalian_JavaScript_Background_Check_Navigator.html)
 
@@ -364,6 +370,8 @@ https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Character_Stud
 ---
 
 ## NW.js
+
+[CATopalian NWJS Add to Array](https://github.com/ChristopherAndrewTopalian/CATopalian_NWJS_Add_to_Array)
 [CATopalian_JavaScript_NW.js
 ](https://github.com/ChristopherAndrewTopalian/CATopalian_JavaScript_NW.js)
 
