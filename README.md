@@ -18,7 +18,11 @@ Christopher Andrew Topalian
 
 pip install --upgrade pyside6dom  
 
+[CATopalian PY PySide6DOM Volcano Map](https://github.com/ChristopherAndrewTopalian/CATopalian_PY_PySide6DOM_Volcano_Map)
+
 [CATopalian_PY_PySide6DOM_Earthquake_Map](https://github.com/ChristopherAndrewTopalian/CATopalian_PY_PySide6DOM_Earthquake_Map)  
+
+[CATopalian PY PySide6DOM Hurricane Map](https://github.com/ChristopherAndrewTopalian/CATopalian_PY_PySide6DOM_Hurricane_Map)
 
 [CATopalian_PY_PySide6DOM_PyTorch_Image_Classifier](https://github.com/ChristopherAndrewTopalian/CATopalian_PY_PySide6DOM_PyTorch_Image_Classifier)  
 
@@ -98,6 +102,8 @@ https://christopherandrewtopalian.github.io/CATopalian_Game_Engine_Data_Navigato
 [CATopalian JavaScript Comic Book Creator](https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Comic_Book_Creator/CATopalian_JavaScript_Comic_Book_Creator.html)
 
 [CATopalian JavaScript Object Oriented Game Design](https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Object_Oriented_Game_Design/CATopalian_JavaScript_Object_Oriented_Game_Design.html)
+
+[CATopalian JS Pinball](https://christopherandrewtopalian.github.io/CATopalian_JS_Pinball/CATopalian_JS_Pinball.html)
 
 ---
 
@@ -227,6 +233,8 @@ https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Character_Stud
 
 # TEXT
 
+[CATopalian JS Text to Speech.html](https://christopherandrewtopalian.github.io/CATopalian_JS_Text_to_Speech/CATopalian_JS_Text_to_Speech.html)
+
 [CATopalian JS Data Pipeline Tutorials](https://christopherandrewtopalian.github.io/CATopalian_JS_Data_Pipeline_Tutorials/index_links.html)
 
 [CATopalian JavaScript Teacher](https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Teacher/CATopalian_JavaScript_Teacher.html)
@@ -303,6 +311,8 @@ https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Character_Stud
 
 [CATopalian_JS_Hurricane_Map.html](https://christopherandrewtopalian.github.io/CATopalian_JS_Hurricane_Map/CATopalian_JS_Hurricane_Map.html)
 
+[CATopalian NWJS Hurricane Map](https://github.com/ChristopherAndrewTopalian/CATopalian_NWJS_Hurricane_Map)
+
 ## GENETICS
 
 [CATopalian_JavaScript_Genetics_Navigator](https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Genetics_Navigator/CATopalian_JavaScript_Genetics_Navigator.html)
@@ -340,6 +350,8 @@ https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Character_Stud
 [CATopalian_JavaScript_Library](https://github.com/ChristopherAndrewTopalian/CATopalian_JavaScript_Library)
 
 [JavaScript Computer Science](https://github.com/ChristopherAndrewTopalian/JavaScript_Computer_Science)
+
+[CATopalian JS AoO](https://github.com/ChristopherAndrewTopalian/CATopalian_JS_AoO)
 
 ---
 
@@ -388,11 +400,13 @@ https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Character_Stud
 
 ---
 
-# Electronics
+<details>
+<summary> Electronics </summary>
 
 [CATopalian Thin Wiretronics](https://github.com/ChristopherAndrewTopalian/CATopalian_Thin_Wiretronics)
 
 [CATopalian_Electronics](https://github.com/ChristopherAndrewTopalian/CATopalian_Electronics)
+</detail>
 
 ---
 
