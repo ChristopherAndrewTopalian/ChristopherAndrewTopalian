@@ -84,6 +84,8 @@ pip install --upgrade pyside6dom
 
 # 2D GAME DESIGN
 
+[CATopalian JS Canvas Billiards](https://christopherandrewtopalian.github.io/CATopalian_JS_Canvas_Billiards/CATopalian_JS_Canvas_Billiards.html)
+
 [CATopalian JS DOD Tutorials](https://github.com/ChristopherAndrewTopalian/CATopalian_JS_DOD_Tutorials)
 
 [CATopalian JS DOD 2D Top Down Game World](https://christopherandrewtopalian.github.io/CATopalian_JS_DOD_2D_Top_Down_Game_World/CATopalian_JS_DOD_2D_Top_Down_Game_World.html)
@@ -240,6 +242,8 @@ https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Character_Stud
 [CATopalian JavaScript Teacher](https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Teacher/CATopalian_JavaScript_Teacher.html)
 
 [CATopalian_JavaScript_Address_Book](https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Address_Book/CATopalian_JavaScript_Address_Book.html)
+
+[CATopalian JS Book Navigator](https://christopherandrewtopalian.github.io/CATopalian_JS_Book_Navigator/CATopalian_JS_Book_Navigator.html)
 
 [CATopalian_JavaScript_Book_Navigator](https://christopherandrewtopalian.github.io/CATopalian_JavaScript_Book_Navigator/CATopalian_JavaScript_Book_Navigator.html)
 
