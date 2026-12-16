@@ -11,6 +11,7 @@ Christopher Andrew Topalian
 [LATEST REPOSITORIES](https://github.com/ChristopherAndrewTopalian?tab=repositories)  
 
 <details>
+
 <summary> PYTHON </summary>
 [pyside6dom](https://github.com/ChristopherAndrewTopalian/pyside6dom)  
 
@@ -66,12 +67,14 @@ pip install --upgrade pyside6dom
 
 <details>
   <summary> C++ </summary>
+
 [CATopalian_CPP_Revolution](https://github.com/ChristopherAndrewTopalian/CATopalian_CPP_Revolution)
 
 [cppjs](https://github.com/ChristopherAndrewTopalian/cppjs)  
 </details>
 
 <details>
+
   <summary> JAVASCRIPT</summary>
 
 [CATopalian JavaScript](https://christopherandrewtopalian.github.io/CATopalian_JavaScript/CATopalian_JavaScript.html)  
