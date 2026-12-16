@@ -58,6 +58,11 @@ pip install --upgrade pyside6dom
 </details>
 
 <details>
+<summary>C</summary>
+[CATopalian C Computer Science](https://github.com/ChristopherAndrewTopalian/CATopalian_C_Computer_Science)
+</details>
+
+<details>
   <summary> C++ </summary>
 [CATopalian_CPP_Revolution](https://github.com/ChristopherAndrewTopalian/CATopalian_CPP_Revolution)
 
