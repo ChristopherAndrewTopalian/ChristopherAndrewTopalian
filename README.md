@@ -59,7 +59,9 @@ pip install --upgrade pyside6dom
 
 <details>
 <summary>C</summary>
-[CATopalian C Computer Science](https://github.com/ChristopherAndrewTopalian/CATopalian_C_Computer_Science)
+
+  [CATopalian C Computer Science](https://github.com/ChristopherAndrewTopalian/CATopalian_C_Computer_Science)
+
 </details>
 
 <details>
